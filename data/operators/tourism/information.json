@@ -44,6 +44,29 @@
         "operator:wikidata": "Q16998911",
         "tourism": "information"
       }
+    },
+    {
+      "displayName": "Universidad de Zaragoza",
+      "id": "universidaddezaragoza-eb9929",
+      "locationSet": {
+        "include": [
+          "es-hu.geojson",
+          "es-te.geojson",
+          "es-z.geojson"
+        ]
+      },
+      "matchNames": [
+        "uni zaragoza",
+        "universidad zaragoza",
+        "unizar",
+        "uz"
+      ],
+      "tags": {
+        "operator": "Universidad de Zaragoza",
+        "operator:type": "university",
+        "operator:wikidata": "Q633561",
+        "tourism": "information"
+      }
     }
   ]
 }

@@ -225,8 +225,7 @@
       "tags": {
         "amenity": "charging_station",
         "brand": "ChargeOne",
-        "brand:wikidata": "Q136273643",
-        "name": "ChargeOne"
+        "brand:wikidata": "Q136273643"
       }
     },
     {
@@ -1031,6 +1030,16 @@
         "brand:wikidata": "Q138332705",
         "name": "MartEV",
         "name:en": "MartEV"
+      }
+    },
+    {
+      "displayName": "MELIB",
+      "id": "melib-db8bbb",
+      "locationSet": {"include": ["es-ib"]},
+      "tags": {
+        "amenity": "charging_station",
+        "brand": "MELIB",
+        "brand:wikidata": "Q142595459"
       }
     },
     {

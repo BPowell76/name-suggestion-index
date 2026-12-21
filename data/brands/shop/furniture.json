@@ -1451,8 +1451,10 @@
     },
     {
       "displayName": "Mobilier de France",
-      "id": "mobilierdefrance-419760",
-      "locationSet": {"include": ["fx"]},
+      "id": "mobilierdefrance-425622",
+      "locationSet": {
+        "include": ["fx", "gp", "mf", "mq"]
+      },
       "tags": {
         "brand": "Mobilier de France",
         "brand:wikidata": "Q48759410",
@@ -2144,6 +2146,7 @@
     },
     {
       "displayName": "Story",
+      "id": "story-18f673",
       "locationSet": {"include": ["fr"]},
       "tags": {
         "brand": "Story",

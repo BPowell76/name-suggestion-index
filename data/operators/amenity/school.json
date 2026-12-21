@@ -6778,6 +6778,17 @@
       }
     },
     {
+      "displayName": "Blessed Chiara Badano Catholic Education Trust",
+      "id": "blessedchiarabadanocatholiceducationtrust-7a837c",
+      "locationSet": {"include": ["gb-eng"]},
+      "tags": {
+        "amenity": "school",
+        "operator": "Blessed Chiara Badano Catholic Education Trust",
+        "operator:type": "private",
+        "operator:wikidata": "Q122616234"
+      }
+    },
+    {
       "displayName": "Blessed Christopher Wharton Catholic Academy Trust",
       "id": "blessedchristopherwhartoncatholicacademytrust-7a837c",
       "locationSet": {"include": ["gb-eng"]},
@@ -28337,6 +28348,17 @@
       }
     },
     {
+      "displayName": "London South East Academies Trust",
+      "id": "londonsoutheastacademiestrust-7a837c",
+      "locationSet": {"include": ["gb-eng"]},
+      "tags": {
+        "amenity": "school",
+        "operator": "London South East Academies Trust",
+        "operator:type": "private",
+        "operator:wikidata": "Q122683219"
+      }
+    },
+    {
       "displayName": "Long Beach Unified School District",
       "id": "longbeachunifiedschooldistrict-f343c1",
       "locationSet": {
@@ -47625,6 +47647,17 @@
       }
     },
     {
+      "displayName": "St Carlo Acutis Catholic Education Trust",
+      "id": "stcarloacutiscatholiceducationtrust-7a837c",
+      "locationSet": {"include": ["gb-eng"]},
+      "tags": {
+        "amenity": "school",
+        "operator": "St Carlo Acutis Catholic Education Trust",
+        "operator:type": "private",
+        "operator:wikidata": "Q16152287"
+      }
+    },
+    {
       "displayName": "St Chad's Academies Trust",
       "id": "stchadsacademiestrust-26e9df",
       "locationSet": {"include": ["gb"]},
@@ -50673,28 +50706,6 @@
         "operator": "The Bath and Wells Diocesan Academies Trust",
         "operator:type": "private",
         "operator:wikidata": "Q121704510"
-      }
-    },
-    {
-      "displayName": "The Bishop Konstant Catholic Academy Trust",
-      "id": "thebishopkonstantcatholicacademytrust-7a837c",
-      "locationSet": {"include": ["gb-eng"]},
-      "tags": {
-        "amenity": "school",
-        "operator": "The Bishop Konstant Catholic Academy Trust",
-        "operator:type": "private",
-        "operator:wikidata": "Q122616234"
-      }
-    },
-    {
-      "displayName": "The Bishop Wheeler Catholic Academy Trust",
-      "id": "thebishopwheelercatholicacademytrust-7a837c",
-      "locationSet": {"include": ["gb-eng"]},
-      "tags": {
-        "amenity": "school",
-        "operator": "The Bishop Wheeler Catholic Academy Trust",
-        "operator:type": "private",
-        "operator:wikidata": "Q16152287"
       }
     },
     {

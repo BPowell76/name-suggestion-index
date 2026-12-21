@@ -50,6 +50,34 @@
       }
     },
     {
+      "displayName": "100 Montaditos",
+      "id": "100montaditos-60bc49",
+      "locationSet": {
+        "include": [
+          "cl",
+          "do",
+          "ec",
+          "es",
+          "fr",
+          "gt",
+          "it",
+          "mx",
+          "pa",
+          "pt",
+          "py",
+          "us"
+        ]
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "100 Montaditos",
+        "brand:wikidata": "Q8355805",
+        "cuisine": "tapas",
+        "name": "100 Montaditos",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "21風味館",
       "id": "21plus-60a4d5",
       "locationSet": {"include": ["tw"]},
@@ -599,10 +627,25 @@
       }
     },
     {
-      "displayName": "Bageterie Boulevard",
-      "id": "bageterieboulevard-57c7d8",
+      "displayName": "Bagelstein",
+      "id": "bagelstein-62c71a",
       "locationSet": {
-        "include": ["ae", "cz", "de", "sk"]
+        "include": ["be", "ch", "fx", "in", "lu"]
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Bagelstein",
+        "brand:wikidata": "Q24354342",
+        "cuisine": "bagel",
+        "name": "Bagelstein",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Bageterie Boulevard",
+      "id": "bageterieboulevard-f78441",
+      "locationSet": {
+        "include": ["ae", "at", "cz", "de", "sk"]
       },
       "tags": {
         "amenity": "fast_food",
@@ -722,6 +765,19 @@
       }
     },
     {
+      "displayName": "BCHEF",
+      "id": "bchef-11ef38",
+      "locationSet": {"include": ["fx"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "BCHEF",
+        "brand:wikidata": "Q92049473",
+        "cuisine": "burger",
+        "name": "BCHEF",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Beijing Bites",
       "id": "beijingbites-aba431",
       "locationSet": {"include": ["in"]},
@@ -737,9 +793,17 @@
     },
     {
       "displayName": "Belchicken",
-      "id": "belchicken-43a8cb",
+      "id": "belchicken-7a8e39",
       "locationSet": {
-        "include": ["be", "de", "fx", "it", "pt"]
+        "include": [
+          "be",
+          "bf",
+          "de",
+          "fx",
+          "it",
+          "nl",
+          "pt"
+        ]
       },
       "tags": {
         "amenity": "fast_food",
@@ -928,6 +992,19 @@
         "cuisine": "sandwich;bakery",
         "name": "Bitesize Greggs",
         "takeaway": "only"
+      }
+    },
+    {
+      "displayName": "Black & White Burger",
+      "id": "blackandwhiteburger-11925b",
+      "locationSet": {"include": ["be", "fx"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Black & White Burger",
+        "brand:wikidata": "Q114180329",
+        "cuisine": "burger",
+        "name": "Black & White Burger",
+        "takeaway": "yes"
       }
     },
     {
@@ -1327,11 +1404,12 @@
     },
     {
       "displayName": "Buona",
-      "id": "buona-8ba3f5",
+      "id": "buona-e1c6de",
       "locationSet": {
         "include": [
           "us-il.geojson",
           "us-in.geojson",
+          "us-tn.geojson",
           "us-wi.geojson"
         ]
       },
@@ -1663,12 +1741,14 @@
     },
     {
       "displayName": "California Fish Grill",
-      "id": "californiafishgrill-63b571",
+      "id": "californiafishgrill-c54568",
       "locationSet": {
         "include": [
           "us-az.geojson",
           "us-ca.geojson",
-          "us-nv.geojson"
+          "us-md.geojson",
+          "us-nv.geojson",
+          "us-va.geojson"
         ]
       },
       "tags": {
@@ -2263,9 +2343,11 @@
       "id": "cigkoftem-7c8ccc",
       "locationSet": {
         "include": [
+          "ae",
           "at",
           "be",
           "bg",
+          "ch",
           "de",
           "es",
           "fr",
@@ -2500,9 +2582,13 @@
     },
     {
       "displayName": "Cottage Inn Pizza",
-      "id": "cottageinnpizza-d6ff93",
+      "id": "cottageinnpizza-3ffb92",
       "locationSet": {
-        "include": ["us-mi.geojson"]
+        "include": [
+          "us-in.geojson",
+          "us-mi.geojson",
+          "us-oh.geojson"
+        ]
       },
       "tags": {
         "amenity": "fast_food",
@@ -2528,6 +2614,19 @@
         "brand:wikidata": "Q5178843",
         "cuisine": "sandwich",
         "name": "Cousins Subs",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Crêpe Touch",
+      "id": "crepetouch-11ef38",
+      "locationSet": {"include": ["fx"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Crêpe Touch",
+        "brand:wikidata": "Q142387557",
+        "cuisine": "crepe",
+        "name": "Crêpe Touch",
         "takeaway": "yes"
       }
     },
@@ -2944,6 +3043,7 @@
         "domino's pizza (nsr)",
         "domino's pizza india"
       ],
+      "preserveTags": ["^takeaway$"],
       "tags": {
         "amenity": "fast_food",
         "brand": "Domino's",
@@ -3071,28 +3171,38 @@
     },
     {
       "displayName": "Duck Donuts",
-      "id": "duckdonuts-6333a9",
+      "id": "duckdonuts-bdbde6",
       "locationSet": {
         "include": [
+          "bs",
           "ca-on.geojson",
+          "cw",
           "eg",
+          "gb",
+          "ph",
+          "pk",
+          "qa",
           "sa",
+          "th",
           "us-ar.geojson",
           "us-az.geojson",
           "us-ca.geojson",
           "us-co.geojson",
+          "us-ct.geojson",
           "us-fl.geojson",
           "us-ga.geojson",
           "us-id.geojson",
           "us-il.geojson",
           "us-ks.geojson",
           "us-ky.geojson",
+          "us-ma.geojson",
           "us-md.geojson",
           "us-mi.geojson",
           "us-mn.geojson",
           "us-mo.geojson",
           "us-nc.geojson",
           "us-nj.geojson",
+          "us-nv.geojson",
           "us-ny.geojson",
           "us-oh.geojson",
           "us-pa.geojson",
@@ -3100,7 +3210,8 @@
           "us-tn.geojson",
           "us-tx.geojson",
           "us-ut.geojson",
-          "us-va.geojson"
+          "us-va.geojson",
+          "us-wi.geojson"
         ]
       },
       "matchNames": ["duck doughnuts"],
@@ -3629,6 +3740,20 @@
       }
     },
     {
+      "displayName": "Famous Belgian Waffles",
+      "id": "famousbelgianwaffles-33d36e",
+      "locationSet": {"include": ["ph"]},
+      "matchNames": ["famous belgian waffle"],
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Famous Belgian Waffles",
+        "brand:wikidata": "Q141550541",
+        "cuisine": "waffle",
+        "name": "Famous Belgian Waffles",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Farmer Boys",
       "id": "farmerboys-63b571",
       "locationSet": {
@@ -3818,19 +3943,6 @@
       }
     },
     {
-      "displayName": "Fishbowl",
-      "id": "fishbowl-d43c69",
-      "locationSet": {"include": ["au"]},
-      "tags": {
-        "amenity": "fast_food",
-        "brand": "Fishbowl",
-        "brand:wikidata": "Q110785465",
-        "cuisine": "salad",
-        "name": "Fishbowl",
-        "takeaway": "yes"
-      }
-    },
-    {
       "displayName": "Five Guys",
       "id": "fiveguys-f26f5c",
       "locationSet": {
@@ -3870,6 +3982,20 @@
         "cuisine": "burger",
         "name": "Five Guys",
         "official_name": "Five Guys Burgers and Fries",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Five Pizza Original",
+      "id": "fivepizzaoriginal-11ef38",
+      "locationSet": {"include": ["fx"]},
+      "matchNames": ["five pizza"],
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Five Pizza Original",
+        "brand:wikidata": "Q136530646",
+        "cuisine": "pizza",
+        "name": "Five Pizza Original",
         "takeaway": "yes"
       }
     },
@@ -3979,14 +4105,33 @@
     },
     {
       "displayName": "Four Star Pizza",
-      "id": "fourstarpizza-f334ca",
-      "locationSet": {"include": ["ie"]},
+      "id": "fourstarpizza-1b23ec",
+      "locationSet": {
+        "include": ["gb-nir", "ie"]
+      },
       "tags": {
         "amenity": "fast_food",
         "brand": "Four Star Pizza",
         "brand:wikidata": "Q5475559",
         "cuisine": "pizza",
         "name": "Four Star Pizza",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Frank Burger",
+      "id": "frankburger-c56583",
+      "locationSet": {"include": ["kr"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "프랭크버거",
+        "brand:en": "Frank Burger",
+        "brand:ko": "프랭크버거",
+        "brand:wikidata": "Q142190909",
+        "cuisine": "burger",
+        "name": "프랭크버거",
+        "name:en": "Frank Burger",
+        "name:ko": "프랭크버거",
         "takeaway": "yes"
       }
     },
@@ -4294,15 +4439,9 @@
     },
     {
       "displayName": "German Doner Kebab",
-      "id": "germandonerkebab-85aed8",
+      "id": "germandonerkebab-289d55",
       "locationSet": {
-        "include": [
-          "ae",
-          "ca",
-          "gb-eng",
-          "se",
-          "us"
-        ]
+        "include": ["ae", "ca", "gb", "se", "us"]
       },
       "tags": {
         "amenity": "fast_food",
@@ -4721,20 +4860,23 @@
     },
     {
       "displayName": "Hangry Joe's Hot Chicken & Wings",
-      "id": "hangryjoeshotchickenandwings-10afbb",
+      "id": "hangryjoeshotchickenandwings-544a84",
       "locationSet": {
         "include": [
           "us-al.geojson",
+          "us-ar.geojson",
           "us-ca.geojson",
           "us-dc.geojson",
           "us-de.geojson",
           "us-fl.geojson",
+          "us-hi.geojson",
           "us-il.geojson",
           "us-in.geojson",
           "us-la.geojson",
           "us-md.geojson",
           "us-mi.geojson",
           "us-mn.geojson",
+          "us-mo.geojson",
           "us-nc.geojson",
           "us-nd.geojson",
           "us-nj.geojson",
@@ -6254,8 +6396,10 @@
     },
     {
       "displayName": "La Donuteria",
-      "id": "ladonuteria-369100",
-      "locationSet": {"include": ["145", "150"]},
+      "id": "ladonuteria-d11d41",
+      "locationSet": {
+        "include": ["145", "150", "eg"]
+      },
       "tags": {
         "alt_name": "La Donuteria",
         "amenity": "fast_food",
@@ -6653,14 +6797,16 @@
     },
     {
       "displayName": "Lviv Croissants",
-      "id": "lvivcroissants-1b3cb0",
+      "id": "lvivcroissants-9a9b86",
       "locationSet": {
         "include": [
           "cz",
           "pl",
           "sk",
           "ua",
-          "us-ga.geojson"
+          "us-ca.geojson",
+          "us-ga.geojson",
+          "us-wa.geojson"
         ]
       },
       "matchNames": [
@@ -7255,6 +7401,18 @@
         "cuisine": "salad",
         "diet:vegan": "yes",
         "diet:vegetarian": "yes",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Mister York",
+      "id": "misteryork-72e24f",
+      "locationSet": {"include": ["se"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Mister York",
+        "brand:wikidata": "Q138500903",
+        "cuisine": "burger",
         "takeaway": "yes"
       }
     },
@@ -7930,7 +8088,7 @@
     },
     {
       "displayName": "Oakberry Açaí bowls",
-      "id": "oakberryacaibowls-5bb50d",
+      "id": "oakberryacaibowls-f034bf",
       "locationSet": {
         "include": [
           "ae",
@@ -7953,12 +8111,16 @@
           "gb",
           "gr",
           "hr",
+          "id",
           "ie",
           "il",
           "it",
+          "kr",
+          "lu",
           "mt",
           "mx",
           "nl",
+          "no",
           "pe",
           "pl",
           "pt",
@@ -7966,8 +8128,10 @@
           "qa",
           "ro",
           "sa",
+          "se",
           "si",
           "th",
+          "tr",
           "us"
         ]
       },
@@ -8287,17 +8451,21 @@
       }
     },
     {
-      "displayName": "Pans & Company",
-      "id": "pansandcompany-b2cd69",
+      "displayName": "Pans",
+      "id": "pans-b2cd69",
       "locationSet": {
         "include": ["es", "it", "pt"]
       },
+      "matchNames": [
+        "pans & co.",
+        "pans & company"
+      ],
       "tags": {
         "amenity": "fast_food",
-        "brand": "Pans & Company",
+        "brand": "Pans",
         "brand:wikidata": "Q11697586",
         "cuisine": "sandwich",
-        "name": "Pans & Company",
+        "name": "Pans",
         "takeaway": "yes"
       }
     },
@@ -8679,10 +8847,11 @@
     },
     {
       "displayName": "Pizza Depot",
-      "id": "pizzadepot-a3b89f",
+      "id": "pizzadepot-601754",
       "locationSet": {
         "include": [
           "ca-ab.geojson",
+          "ca-bc.geojson",
           "ca-mb.geojson",
           "ca-on.geojson",
           "ca-sk.geojson"
@@ -9034,6 +9203,19 @@
       }
     },
     {
+      "displayName": "Planet Sushi",
+      "id": "planetsushi-11ef38",
+      "locationSet": {"include": ["fx"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Planet Sushi",
+        "brand:wikidata": "Q142387918",
+        "cuisine": "sushi;japanese",
+        "name": "Planet Sushi",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Playa Bowls",
       "id": "playabowls-4d2ff4",
       "locationSet": {"include": ["us"]},
@@ -9098,8 +9280,8 @@
       }
     },
     {
-      "displayName": "Poke House",
-      "id": "pokehouse-b87c08",
+      "displayName": "Poke House (International)",
+      "id": "pokehouse-800f57",
       "locationSet": {
         "include": [
           "es",
@@ -9108,7 +9290,7 @@
           "it",
           "pt",
           "ro",
-          "us"
+          "us-fl.geojson"
         ]
       },
       "tags": {
@@ -9117,6 +9299,26 @@
         "brand:wikidata": "Q123399421",
         "cuisine": "poke",
         "name": "Poke House",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Poké House (Western US)",
+      "id": "pokehouse-b1ec16",
+      "locationSet": {
+        "include": [
+          "us-ca.geojson",
+          "us-ga.geojson",
+          "us-nv.geojson",
+          "us-or.geojson"
+        ]
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Poké House",
+        "brand:wikidata": "Q141990576",
+        "cuisine": "poke",
+        "name": "Poké House",
         "takeaway": "yes"
       }
     },
@@ -9294,6 +9496,23 @@
         "cuisine": "sandwich",
         "name": "Potbelly",
         "official_name": "Potbelly Sandwich Works",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Poulet Rouge",
+      "id": "pouletrouge-e49d2e",
+      "locationSet": {"include": ["ca"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Poulet Rouge",
+        "brand:wikidata": "Q142144603",
+        "cuisine": "chicken",
+        "diet:gluten_free": "yes",
+        "diet:halal": "yes",
+        "diet:lactose_free": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Poulet Rouge",
         "takeaway": "yes"
       }
     },
@@ -10338,6 +10557,22 @@
       }
     },
     {
+      "displayName": "SoBe Burger",
+      "id": "sobeburger-a05b9b",
+      "locationSet": {
+        "include": ["gb-eng", "gb-sct"]
+      },
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "SoBe Burger",
+        "brand:wikidata": "Q142846891",
+        "cuisine": "burger",
+        "diet:vegan": "yes",
+        "name": "SoBe Burger",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Sonic",
       "id": "sonic-658eea",
       "locationSet": {"include": ["001"]},
@@ -11332,11 +11567,13 @@
     },
     {
       "displayName": "Tex's Chicken & Burgers",
-      "id": "texschickenandburgers-577b43",
+      "id": "texschickenandburgers-ea6483",
       "locationSet": {
         "include": [
+          "us-nj.geojson",
           "us-ny.geojson",
-          "us-pa.geojson"
+          "us-pa.geojson",
+          "us-va.geojson"
         ]
       },
       "matchNames": [
@@ -11583,6 +11820,19 @@
         "brand:wikidata": "Q116737896",
         "cuisine": "milkshake",
         "name": "The Yard Milkshake Bar",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Thisbowl",
+      "id": "thisbowl-d43c69",
+      "locationSet": {"include": ["au"]},
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Thisbowl",
+        "brand:wikidata": "Q110785465",
+        "cuisine": "salad",
+        "name": "Thisbowl",
         "takeaway": "yes"
       }
     },
@@ -11984,10 +12234,8 @@
     },
     {
       "displayName": "Velvet Taco",
-      "id": "velvettaco-e4cf42",
-      "locationSet": {
-        "include": ["gb-eng", "us"]
-      },
+      "id": "velvettaco-56a2ff",
+      "locationSet": {"include": ["gb", "us"]},
       "tags": {
         "amenity": "fast_food",
         "brand": "Velvet Taco",

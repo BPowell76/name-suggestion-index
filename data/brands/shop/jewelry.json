@@ -403,8 +403,10 @@
     },
     {
       "displayName": "David Yurman",
-      "id": "davidyurman-70f101",
-      "locationSet": {"include": ["us"]},
+      "id": "davidyurman-98e5e3",
+      "locationSet": {
+        "include": ["ca", "fr", "hk", "us"]
+      },
       "tags": {
         "brand": "David Yurman",
         "brand:wikidata": "Q5241390",
@@ -1075,6 +1077,17 @@
       }
     },
     {
+      "displayName": "P.C. Chandra Jewellers",
+      "id": "pcchandrajewellers-96eeb4",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "P.C. Chandra Jewellers",
+        "brand:wikidata": "Q142242366",
+        "name": "P.C. Chandra Jewellers",
+        "shop": "jewelry"
+      }
+    },
+    {
       "displayName": "Pan Club",
       "id": "panclub-ee45ea",
       "locationSet": {"include": ["ru"]},
@@ -1186,6 +1199,17 @@
         "brand": "Schaap en Citroen",
         "brand:wikidata": "Q1984947",
         "name": "Schaap en Citroen",
+        "shop": "jewelry"
+      }
+    },
+    {
+      "displayName": "Senco Gold & Diamonds",
+      "id": "sencogoldanddiamonds-96eeb4",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Senco Gold & Diamonds",
+        "brand:wikidata": "Q131845264",
+        "name": "Senco Gold & Diamonds",
         "shop": "jewelry"
       }
     },
@@ -1309,17 +1333,6 @@
         "brand:wikidata": "Q1066858",
         "name": "Tiffany & Company",
         "official_name": "Tiffany & Co.",
-        "shop": "jewelry"
-      }
-    },
-    {
-      "displayName": "Titan",
-      "id": "titan-96eeb4",
-      "locationSet": {"include": ["in"]},
-      "tags": {
-        "brand": "Titan",
-        "brand:wikidata": "Q3536932",
-        "name": "Titan",
         "shop": "jewelry"
       }
     },

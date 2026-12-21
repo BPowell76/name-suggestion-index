@@ -121,6 +121,17 @@
       }
     },
     {
+      "displayName": "Helios",
+      "id": "helios-3643f6",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Helios",
+        "brand:wikidata": "Q127771850",
+        "name": "Helios",
+        "shop": "watches"
+      }
+    },
+    {
       "displayName": "Hublot",
       "id": "hublot-101248",
       "locationSet": {"include": ["001"]},
@@ -350,6 +361,18 @@
         "brand": "Tissot",
         "brand:wikidata": "Q659530",
         "name": "Tissot",
+        "shop": "watches"
+      }
+    },
+    {
+      "displayName": "Titan",
+      "id": "titan-3643f6",
+      "locationSet": {"include": ["in"]},
+      "matchTags": ["shop/jewelry"],
+      "tags": {
+        "brand": "Titan",
+        "brand:wikidata": "Q142274160",
+        "name": "Titan",
         "shop": "watches"
       }
     },

@@ -414,16 +414,16 @@
       }
     },
     {
-      "displayName": "Clever fit",
+      "displayName": "clever fit",
       "id": "cleverfit-1d011d",
       "locationSet": {
         "include": ["at", "ch", "de"]
       },
       "tags": {
-        "brand": "Clever fit",
+        "brand": "clever fit",
         "brand:wikidata": "Q27909675",
         "leisure": "fitness_centre",
-        "name": "Clever fit"
+        "name": "clever fit"
       }
     },
     {
@@ -1213,6 +1213,17 @@
       }
     },
     {
+      "displayName": "Les Cercles de la Forme",
+      "id": "lescerclesdelaforme-678d1b",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "Les Cercles de la Forme",
+        "brand:wikidata": "Q142607555",
+        "leisure": "fitness_centre",
+        "name": "Les Cercles de la Forme"
+      }
+    },
+    {
       "displayName": "Let's Go Fitness",
       "id": "letsgofitness-2831bb",
       "locationSet": {"include": ["ch"]},
@@ -1720,6 +1731,17 @@
         "brand": "Station 24",
         "leisure": "fitness_centre",
         "name": "Station 24"
+      }
+    },
+    {
+      "displayName": "Stay Fit Gym",
+      "id": "stayfitgym-fa50b9",
+      "locationSet": {"include": ["ro"]},
+      "tags": {
+        "brand": "Stay Fit Gym",
+        "brand:wikidata": "Q142176474",
+        "leisure": "fitness_centre",
+        "name": "Stay Fit Gym"
       }
     },
     {

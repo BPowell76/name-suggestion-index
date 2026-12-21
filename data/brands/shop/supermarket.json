@@ -742,10 +742,11 @@
     },
     {
       "displayName": "Berkot's Super Foods",
-      "id": "berkotssuperfoods-5dc7ba",
+      "id": "berkotssuperfoods-4aef6e",
       "locationSet": {
         "include": [
           "us-il.geojson",
+          "us-in.geojson",
           "us-wi.geojson"
         ]
       },
@@ -1098,7 +1099,7 @@
       "locationSet": {"include": ["es"]},
       "tags": {
         "brand": "Bonpreu",
-        "brand:wikidata": "Q11924747",
+        "brand:wikidata": "Q142166636",
         "name": "Bonpreu",
         "shop": "supermarket"
       }
@@ -1515,9 +1516,12 @@
     },
     {
       "displayName": "Cermak Fresh Market",
-      "id": "cermakfreshmarket-5ca8e2",
+      "id": "cermakfreshmarket-5dc7ba",
       "locationSet": {
-        "include": ["us-il.geojson"]
+        "include": [
+          "us-il.geojson",
+          "us-wi.geojson"
+        ]
       },
       "tags": {
         "brand": "Cermak Fresh Market",
@@ -1585,9 +1589,9 @@
     },
     {
       "displayName": "Choppies",
-      "id": "choppies-8c44d4",
+      "id": "choppies-520983",
       "locationSet": {
-        "include": ["bw", "zm", "zw"]
+        "include": ["bw", "na", "zm", "zw"]
       },
       "tags": {
         "brand": "Choppies",
@@ -2826,6 +2830,17 @@
         "brand": "Eroski",
         "brand:wikidata": "Q1361349",
         "name": "Eroski City",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "displayName": "Esclat",
+      "id": "esclat-774072",
+      "locationSet": {"include": ["ad", "es"]},
+      "tags": {
+        "brand": "Esclat",
+        "brand:wikidata": "Q142163992",
+        "name": "Esclat",
         "shop": "supermarket"
       }
     },
@@ -4670,6 +4685,19 @@
         "brand": "Korzinka",
         "brand:wikidata": "Q110120894",
         "name": "Korzinka",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "displayName": "Kraj",
+      "id": "kraj-4ccde8",
+      "locationSet": {"include": ["sk"]},
+      "tags": {
+        "brand": "Kraj",
+        "brand:wikidata": "Q131154013",
+        "name": "Kraj",
+        "operator": "Terno real estate",
+        "operator:wikidata": "Q96138141",
         "shop": "supermarket"
       }
     },
@@ -8572,9 +8600,12 @@
     },
     {
       "displayName": "Superior Grocers",
-      "id": "superiorgrocers-097dbf",
+      "id": "superiorgrocers-cdf532",
       "locationSet": {
-        "include": ["us-ca.geojson"]
+        "include": [
+          "us-ca.geojson",
+          "us-nv.geojson"
+        ]
       },
       "matchNames": ["superior"],
       "tags": {
@@ -8781,8 +8812,6 @@
         "brand": "Tempo",
         "brand:wikidata": "Q41629254",
         "name": "Tempo",
-        "operator": "COOP Jednota",
-        "operator:wikidata": "Q41629254",
         "shop": "supermarket"
       }
     },
@@ -8807,6 +8836,21 @@
         "brand": "Terno",
         "brand:wikidata": "Q131153895",
         "name": "Terno",
+        "operator": "Terno real estate",
+        "operator:wikidata": "Q96138141",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "displayName": "Terno plus",
+      "id": "ternoplus-4ccde8",
+      "locationSet": {"include": ["sk"]},
+      "tags": {
+        "brand": "Terno plus",
+        "brand:wikidata": "Q131153895",
+        "name": "Terno plus",
+        "operator": "Terno real estate",
+        "operator:wikidata": "Q96138141",
         "shop": "supermarket"
       }
     },

@@ -153,9 +153,10 @@
     },
     {
       "displayName": "7 Leaves Cafe",
-      "id": "7leavescafe-32992d",
+      "id": "7leavescafe-69c018",
       "locationSet": {
         "include": [
+          "us-az.geojson",
           "us-ca.geojson",
           "us-ga.geojson",
           "us-nv.geojson",
@@ -269,8 +270,10 @@
     },
     {
       "displayName": "Aida",
-      "id": "aida-42834c",
-      "locationSet": {"include": ["at"]},
+      "id": "aida-397d1b",
+      "locationSet": {
+        "include": ["at", "de", "sa"]
+      },
       "tags": {
         "amenity": "cafe",
         "brand": "Aida",
@@ -568,9 +571,14 @@
     },
     {
       "displayName": "Better Buzz Coffee",
-      "id": "betterbuzzcoffee-19c2e6",
+      "id": "betterbuzzcoffee-dad2bd",
       "locationSet": {
-        "include": ["us-ca.geojson"]
+        "include": [
+          "us-az.geojson",
+          "us-ca.geojson",
+          "us-fl.geojson",
+          "us-nv.geojson"
+        ]
       },
       "tags": {
         "alt_name": "Better Buzz Coffee Roasters",
@@ -1716,6 +1724,19 @@
       }
     },
     {
+      "displayName": "Coffee Project",
+      "id": "coffeeproject-054740",
+      "locationSet": {"include": ["ph"]},
+      "tags": {
+        "amenity": "cafe",
+        "brand": "Coffee Project",
+        "brand:wikidata": "Q142194734",
+        "cuisine": "coffee_shop",
+        "name": "Coffee Project",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Coffee Republic",
       "id": "coffeerepublic-e1ef51",
       "locationSet": {"include": ["001"]},
@@ -2363,6 +2384,19 @@
         "brand:wikidata": "Q66424373",
         "cuisine": "coffee_shop",
         "name": "Fore Coffee",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "Foxtail Coffee",
+      "id": "foxtailcoffee-243cad",
+      "locationSet": {"include": ["us"]},
+      "tags": {
+        "amenity": "cafe",
+        "brand": "Foxtail Coffee",
+        "brand:wikidata": "Q142407876",
+        "cuisine": "coffee_shop",
+        "name": "Foxtail Coffee",
         "takeaway": "yes"
       }
     },
@@ -4426,9 +4460,12 @@
     },
     {
       "displayName": "Stan's Donuts & Coffee",
-      "id": "stansdonutsandcoffee-f14bdc",
+      "id": "stansdonutsandcoffee-bac8d6",
       "locationSet": {
-        "include": ["us-il-cook_county.geojson"]
+        "include": [
+          "us-il.geojson",
+          "us-in.geojson"
+        ]
       },
       "tags": {
         "amenity": "cafe",
@@ -4695,12 +4732,14 @@
     },
     {
       "displayName": "Tatte Bakery & Cafe",
-      "id": "tattebakeryandcafe-092509",
+      "id": "tattebakeryandcafe-00c4ad",
       "locationSet": {
         "include": [
           "us-dc.geojson",
           "us-ma.geojson",
           "us-md.geojson",
+          "us-nj.geojson",
+          "us-ny.geojson",
           "us-va.geojson"
         ]
       },
@@ -5229,6 +5268,19 @@
       }
     },
     {
+      "displayName": "Tucano Coffee",
+      "id": "tucanocoffee-e1ef51",
+      "locationSet": {"include": ["001"]},
+      "tags": {
+        "amenity": "cafe",
+        "brand": "Tucano Coffee",
+        "brand:wikidata": "Q141299641",
+        "cuisine": "coffee_shop",
+        "name": "Tucano Coffee",
+        "takeaway": "yes"
+      }
+    },
+    {
       "displayName": "Urban Baristas",
       "id": "urbanbaristas-eb3447",
       "locationSet": {
@@ -5331,6 +5383,7 @@
       "id": "watchhouse-289991",
       "locationSet": {
         "include": [
+          "ae",
           "gb-eng",
           "us-ny-new_york_city.geojson"
         ]

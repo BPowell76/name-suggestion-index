@@ -293,8 +293,8 @@
     },
     {
       "displayName": "Bricoman",
-      "id": "bricoman-2f8b67",
-      "locationSet": {"include": ["fx", "pl"]},
+      "id": "bricoman-e3f321",
+      "locationSet": {"include": ["pl"]},
       "tags": {
         "brand": "Bricoman",
         "brand:wikidata": "Q2925142",
@@ -569,8 +569,8 @@
     },
     {
       "displayName": "Dedeman",
-      "id": "dedeman-8112dc",
-      "locationSet": {"include": ["ro"]},
+      "id": "dedeman-c06080",
+      "locationSet": {"include": ["gr", "ro"]},
       "tags": {
         "brand": "Dedeman",
         "brand:wikidata": "Q5249762",
@@ -1029,6 +1029,26 @@
       }
     },
     {
+      "displayName": "Marvin’s Building Materials",
+      "id": "marvinsbuildingmaterials-7953eb",
+      "locationSet": {
+        "include": [
+          "us-al.geojson",
+          "us-ga.geojson",
+          "us-ms.geojson",
+          "us-sc.geojson",
+          "us-tn.geojson"
+        ]
+      },
+      "tags": {
+        "brand": "Marvin’s Building Materials",
+        "brand:wikidata": "Q109395525",
+        "name": "Marvin’s Building Materials",
+        "shop": "doityourself",
+        "short_name": "Marvin’s"
+      }
+    },
+    {
       "displayName": "McCoy's Building Supply",
       "id": "mccoys-27ed78",
       "locationSet": {
@@ -1298,8 +1318,8 @@
     },
     {
       "displayName": "Puuilo",
-      "id": "puuilo-c60d71",
-      "locationSet": {"include": ["fi"]},
+      "id": "puuilo-1d4503",
+      "locationSet": {"include": ["fi", "se"]},
       "tags": {
         "brand": "Puuilo",
         "brand:wikidata": "Q18689102",
@@ -1428,8 +1448,9 @@
     },
     {
       "displayName": "Tecnomat",
-      "id": "tecnomat-afce84",
-      "locationSet": {"include": ["it"]},
+      "id": "tecnomat-5a2eed",
+      "locationSet": {"include": ["fx", "it"]},
+      "matchNames": ["bricoman"],
       "tags": {
         "brand": "Tecnomat",
         "brand:wikidata": "Q111716870",
@@ -1712,24 +1733,31 @@
       "displayName": "Лемана про",
       "id": "abc30a-43446b",
       "locationSet": {"include": ["ru"]},
+      "matchNames": [
+        "leroy merlin",
+        "леруа мерлен"
+      ],
       "tags": {
         "brand": "Лемана про",
+        "brand:wikidata": "Q141497152",
         "name": "Лемана про",
         "shop": "doityourself"
       }
     },
     {
       "displayName": "Леруа Мерлен",
-      "id": "leroymerlin-ea6c83",
-      "locationSet": {"include": ["ru", "ua"]},
+      "id": "leroymerlin-2dbcce",
+      "locationSet": {"include": ["ua"]},
       "tags": {
         "brand": "Леруа Мерлен",
         "brand:en": "Leroy Merlin",
         "brand:ru": "Леруа Мерлен",
+        "brand:uk": "Леруа Мерлен",
         "brand:wikidata": "Q889624",
         "name": "Леруа Мерлен",
         "name:en": "Leroy Merlin",
         "name:ru": "Леруа Мерлен",
+        "name:uk": "Леруа Мерлен",
         "shop": "doityourself"
       }
     },

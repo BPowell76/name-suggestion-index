@@ -138,6 +138,18 @@
       }
     },
     {
+      "displayName": "Climb Up",
+      "id": "climbup-626d17",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "Climb Up",
+        "brand:wikidata": "Q135490019",
+        "leisure": "sports_centre",
+        "name": "Climb Up",
+        "sport": "climbing"
+      }
+    },
+    {
       "displayName": "David Lloyd Clubs",
       "id": "davidlloydclubs-2b43d7",
       "locationSet": {"include": ["gb"]},

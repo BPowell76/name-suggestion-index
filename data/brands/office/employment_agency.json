@@ -34,6 +34,22 @@
       }
     },
     {
+      "displayName": "Adéquat",
+      "id": "adequat-9e0ae6",
+      "locationSet": {"include": ["fr"]},
+      "matchNames": [
+        "adequat interim",
+        "adequat interim recrutement",
+        "le job adequat"
+      ],
+      "tags": {
+        "brand": "Adéquat",
+        "brand:wikidata": "Q126916756",
+        "name": "Adéquat",
+        "office": "employment_agency"
+      }
+    },
+    {
       "displayName": "Agentur für Arbeit",
       "id": "agenturfurarbeit-d474df",
       "locationSet": {"include": ["de"]},
@@ -290,6 +306,17 @@
       }
     },
     {
+      "displayName": "Samsic",
+      "id": "samsic-9e0ae6",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "Samsic",
+        "brand:wikidata": "Q136431282",
+        "name": "Samsic",
+        "office": "employment_agency"
+      }
+    },
+    {
       "displayName": "Servicio Público de Empleo Estatal",
       "id": "serviciopublicodeempleoestatal-83244c",
       "locationSet": {"include": ["es"]},
@@ -299,7 +326,7 @@
       "tags": {
         "brand": "Servicio Público de Empleo Estatal",
         "brand:short": "SEPE",
-        "brand:wikidata": "Q2939495",
+        "brand:wikidata": "Q30295218",
         "name": "Servicio Público de Empleo Estatal",
         "office": "employment_agency"
       }
@@ -376,10 +403,11 @@
     },
     {
       "displayName": "Temporis",
-      "id": "temporis-e5fc42",
-      "locationSet": {"include": ["fx"]},
+      "id": "temporis-1a4f9f",
+      "locationSet": {"include": ["ca", "fx"]},
       "tags": {
         "brand": "Temporis",
+        "brand:wikidata": "Q121136602",
         "name": "Temporis",
         "office": "employment_agency"
       }

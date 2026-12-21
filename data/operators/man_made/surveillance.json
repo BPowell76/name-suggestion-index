@@ -1012,7 +1012,7 @@
       "tags": {
         "man_made": "surveillance",
         "operator": "C5 CDMX",
-        "operator:wikidata": "Q128799742"
+        "operator:wikidata": "Q127891685"
       }
     },
     {
@@ -2324,6 +2324,16 @@
         "man_made": "surveillance",
         "operator": "Denns BioMarkt",
         "operator:wikidata": "Q48883773"
+      }
+    },
+    {
+      "displayName": "Departementenes sikkerhets- og serviceorganisasjon",
+      "id": "dss-be4042",
+      "locationSet": {"include": ["no"]},
+      "tags": {
+        "man_made": "surveillance",
+        "operator": "DSS",
+        "operator:wikidata": "Q5588670"
       }
     },
     {
@@ -8188,15 +8198,6 @@
         "man_made": "surveillance",
         "operator": "Statens vegvesen",
         "operator:wikidata": "Q1468793"
-      }
-    },
-    {
-      "displayName": "Departementenes sikkerhets- og serviceorganisasjon",
-      "locationSet": {"include": ["no"]},
-      "tags": {
-        "man_made": "surveillance",
-        "operator": "DSS",
-        "operator:wikidata": "Q5588670"
       }
     },
     {

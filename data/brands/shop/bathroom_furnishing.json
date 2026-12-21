@@ -22,6 +22,17 @@
       }
     },
     {
+      "displayName": "Espace Aubade",
+      "id": "espaceaubade-80eb03",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "Espace Aubade",
+        "brand:wikidata": "Q126620187",
+        "name": "Espace Aubade",
+        "shop": "bathroom_furnishing"
+      }
+    },
+    {
       "displayName": "Facq",
       "id": "facq-caedbb",
       "locationSet": {"include": ["be"]},

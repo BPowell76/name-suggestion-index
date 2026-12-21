@@ -633,6 +633,18 @@
       }
     },
     {
+      "displayName": "Boticas Perú",
+      "id": "boticasperu-141e89",
+      "locationSet": {"include": ["pe"]},
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Boticas Perú",
+        "brand:wikidata": "Q142189162",
+        "healthcare": "pharmacy",
+        "name": "Boticas Perú"
+      }
+    },
+    {
       "displayName": "Boticas y Salud",
       "id": "boticasysalud-141e89",
       "locationSet": {"include": ["pe"]},
@@ -2079,6 +2091,18 @@
       }
     },
     {
+      "displayName": "Giphar",
+      "id": "giphar-4ed69f",
+      "locationSet": {"include": ["fr"]},
+      "preserveTags": ["^name"],
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Giphar",
+        "brand:wikidata": "Q3107556",
+        "healthcare": "pharmacy"
+      }
+    },
+    {
       "displayName": "Goed",
       "id": "goed-c9bc6f",
       "locationSet": {"include": ["be"]},
@@ -2649,6 +2673,20 @@
         "operator": "CVS Pharmacy",
         "operator:wikidata": "Q2078880",
         "short_name": "Longs"
+      }
+    },
+    {
+      "displayName": "Maelia",
+      "id": "maelia-72c291",
+      "locationSet": {"include": ["rs"]},
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Maelia",
+        "brand:wikidata": "Q141550454",
+        "healthcare": "pharmacy",
+        "name": "Maelia",
+        "name:sr": "Маелиа",
+        "name:sr-Latn": "Maelia"
       }
     },
     {

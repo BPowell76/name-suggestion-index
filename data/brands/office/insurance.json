@@ -1347,7 +1347,7 @@
       "locationSet": {"include": ["de"]},
       "tags": {
         "brand": "Gothaer",
-        "brand:wikidata": "Q28154519",
+        "brand:wikidata": "Q1538743",
         "name": "Gothaer",
         "office": "insurance"
       }
@@ -2588,6 +2588,17 @@
         "brand:short": "Standard",
         "brand:wikidata": "Q7598252",
         "name": "The Standard",
+        "office": "insurance"
+      }
+    },
+    {
+      "displayName": "Thélem assurances",
+      "id": "thelemassurances-6ae572",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "Thélem assurances",
+        "brand:wikidata": "Q18745508",
+        "name": "Thélem assurances",
         "office": "insurance"
       }
     },

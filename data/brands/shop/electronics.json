@@ -424,6 +424,31 @@
       }
     },
     {
+      "displayName": "Digimap",
+      "id": "digimap-9584c3",
+      "locationSet": {"include": ["ph"]},
+      "tags": {
+        "brand": "Digimap",
+        "brand:wikidata": "Q141598393",
+        "name": "Digimap",
+        "shop": "electronics"
+      }
+    },
+    {
+      "displayName": "DJI",
+      "id": "dji-c6ba74",
+      "locationSet": {
+        "include": ["001"],
+        "exclude": ["us"]
+      },
+      "tags": {
+        "brand": "DJI",
+        "brand:wikidata": "Q16924332",
+        "name": "DJI",
+        "shop": "electronics"
+      }
+    },
+    {
       "displayName": "DNS",
       "id": "dns-a9f8fc",
       "locationSet": {"include": ["ge", "ru"]},
@@ -739,6 +764,17 @@
       }
     },
     {
+      "displayName": "Great Eastern Trading",
+      "id": "greateasterntrading-91ea11",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Great Eastern Trading",
+        "brand:wikidata": "Q142449854",
+        "name": "Great Eastern Trading",
+        "shop": "electronics"
+      }
+    },
+    {
       "displayName": "Hartlauer",
       "id": "hartlauer-7212ef",
       "locationSet": {"include": ["at"]},
@@ -942,6 +978,17 @@
         "brand": "Kakto",
         "brand:wikidata": "Q133282913",
         "name": "Kakto",
+        "shop": "electronics"
+      }
+    },
+    {
+      "displayName": "Khosla Electronics",
+      "id": "khoslaelectronics-91ea11",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Khosla Electronics",
+        "brand:wikidata": "Q142449914",
+        "name": "Khosla Electronics",
         "shop": "electronics"
       }
     },
@@ -1397,6 +1444,19 @@
         "brand": "Public",
         "brand:wikidata": "Q12871976",
         "name": "Public",
+        "shop": "electronics"
+      }
+    },
+    {
+      "displayName": "Pulsat",
+      "id": "pulsat-7abb4c",
+      "locationSet": {
+        "include": ["es", "fr", "gp"]
+      },
+      "tags": {
+        "brand": "Pulsat",
+        "brand:wikidata": "Q121323223",
+        "name": "Pulsat",
         "shop": "electronics"
       }
     },

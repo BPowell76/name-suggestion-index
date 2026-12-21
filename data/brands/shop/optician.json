@@ -602,6 +602,17 @@
       }
     },
     {
+      "displayName": "Himalaya Optical",
+      "id": "himalayaoptical-596de2",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Himalaya Optical",
+        "brand:wikidata": "Q142415753",
+        "name": "Himalaya Optical",
+        "shop": "optician"
+      }
+    },
+    {
       "displayName": "Ideal Vision Center",
       "id": "idealvisioncenter-cafbe0",
       "locationSet": {"include": ["ph"]},
@@ -723,6 +734,16 @@
       }
     },
     {
+      "displayName": "Le collectif des Lunetiers",
+      "id": "lecollectifdeslunetiers-0a39a3",
+      "locationSet": {"include": ["fx"]},
+      "tags": {
+        "brand": "Le collectif des Lunetiers",
+        "brand:wikidata": "Q23752663",
+        "shop": "optician"
+      }
+    },
+    {
       "displayName": "Leightons",
       "id": "leightons-610826",
       "locationSet": {"include": ["gb"]},
@@ -801,14 +822,14 @@
       }
     },
     {
-      "displayName": "MANIA",
+      "displayName": "Mania",
       "id": "mania-32f57e",
       "locationSet": {"include": ["sk"]},
       "matchNames": ["optika mania"],
       "tags": {
-        "brand": "MANIA",
+        "brand": "Mania",
         "brand:wikidata": "Q116884324",
-        "name": "MANIA",
+        "name": "Mania",
         "shop": "optician"
       }
     },
@@ -942,6 +963,17 @@
         "brand": "Nissen",
         "brand:wikidata": "Q104025471",
         "name": "Nissen",
+        "shop": "optician"
+      }
+    },
+    {
+      "displayName": "Novooptik",
+      "id": "novooptik-32f57e",
+      "locationSet": {"include": ["sk"]},
+      "tags": {
+        "brand": "Novooptik",
+        "brand:wikidata": "Q141779979",
+        "name": "Novooptik",
         "shop": "optician"
       }
     },
@@ -1246,17 +1278,24 @@
     },
     {
       "displayName": "Pearle",
-      "id": "pearle-603e63",
-      "locationSet": {
-        "include": ["at", "be", "nl"]
-      },
-      "matchNames": [
-        "pearle opticiens",
-        "pearle optik"
-      ],
+      "id": "pearle-a9a11a",
+      "locationSet": {"include": ["be", "nl"]},
+      "matchNames": ["pearle opticiens"],
       "tags": {
         "brand": "Pearle",
         "brand:wikidata": "Q2231148",
+        "name": "Pearle",
+        "shop": "optician"
+      }
+    },
+    {
+      "displayName": "Pearle (Österreich)",
+      "id": "pearle-e307dd",
+      "locationSet": {"include": ["at"]},
+      "matchNames": ["pearle optik"],
+      "tags": {
+        "brand": "Pearle",
+        "brand:wikidata": "Q129492545",
         "name": "Pearle",
         "shop": "optician"
       }
@@ -1590,6 +1629,17 @@
         "brand": "Thiele",
         "brand:wikidata": "Q12339176",
         "name": "Thiele",
+        "shop": "optician"
+      }
+    },
+    {
+      "displayName": "Titan Eye+",
+      "id": "titaneye-596de2",
+      "locationSet": {"include": ["in"]},
+      "tags": {
+        "brand": "Titan Eye+",
+        "brand:wikidata": "Q142243874",
+        "name": "Titan Eye+",
         "shop": "optician"
       }
     },
@@ -1962,6 +2012,21 @@
         "name": "メガネの三城",
         "name:en": "Paris Miki",
         "name:ja": "メガネの三城",
+        "shop": "optician"
+      }
+    },
+    {
+      "displayName": "メガネ本舗",
+      "id": "meganehompo-3bd301",
+      "locationSet": {"include": ["jp"]},
+      "tags": {
+        "brand": "メガネ本舗",
+        "brand:en": "Megane Hompo",
+        "brand:ja": "メガネ本舗",
+        "brand:wikidata": "Q11343509",
+        "name": "メガネ本舗",
+        "name:en": "Megane Hompo",
+        "name:ja": "メガネ本舗",
         "shop": "optician"
       }
     },

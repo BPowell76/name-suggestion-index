@@ -208,9 +208,11 @@
       "tags": {
         "amenity": "bank",
         "brand": "Abu Dhabi Commercial Bank",
+        "brand:ar": "بنك أبوظبي التجاري",
         "brand:en": "Abu Dhabi Commercial Bank",
         "brand:wikidata": "Q4670123",
         "name": "Abu Dhabi Commercial Bank",
+        "name:ar": "بنك أبوظبي التجاري",
         "name:en": "Abu Dhabi Commercial Bank"
       }
     },
@@ -797,6 +799,17 @@
         "brand": "American Eagle Financial Credit Union",
         "brand:wikidata": "Q138529638",
         "name": "American Eagle Financial Credit Union"
+      }
+    },
+    {
+      "displayName": "American Savings Bank",
+      "id": "americansavingsbank-f9a410",
+      "locationSet": {"include": ["us-hi"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "American Savings Bank",
+        "brand:wikidata": "Q4744919",
+        "name": "American Savings Bank"
       }
     },
     {
@@ -2984,6 +2997,23 @@
       }
     },
     {
+      "displayName": "Bank of Okinawa",
+      "id": "bankofokinawa-d7a9e7",
+      "locationSet": {"include": ["jp"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank of Okinawa",
+        "brand:wikidata": "Q4587619",
+        "name": "Bank of Okinawa",
+        "name:en": "The Bank of Okinawa",
+        "name:ja": "沖縄銀行",
+        "name:ja-Hira": "おきなわぎんこう",
+        "name:ko": "오키나와 은행",
+        "operator": "株式会社沖縄銀行",
+        "short_name": "おきぎん"
+      }
+    },
+    {
       "displayName": "Bank of Oklahoma",
       "id": "bankofoklahoma-5d8353",
       "locationSet": {
@@ -4884,6 +4914,28 @@
       }
     },
     {
+      "displayName": "Caja Cusco",
+      "id": "cajacusco-e2ab80",
+      "locationSet": {"include": ["pe"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Caja Cusco",
+        "brand:wikidata": "Q131297732",
+        "name": "Caja Cusco"
+      }
+    },
+    {
+      "displayName": "Caja Huancayo",
+      "id": "cajahuancayo-e2ab80",
+      "locationSet": {"include": ["pe"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Caja Huancayo",
+        "brand:wikidata": "Q130211499",
+        "name": "Caja Huancayo"
+      }
+    },
+    {
       "displayName": "Caja Piura",
       "id": "cajapiura-e2ab80",
       "locationSet": {"include": ["pe"]},
@@ -6441,6 +6493,17 @@
       }
     },
     {
+      "displayName": "ČSOB Stavební spořitelna",
+      "id": "csobstavebnisporitelna-7d13c0",
+      "locationSet": {"include": ["cz"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "ČSOB Stavební spořitelna",
+        "brand:wikidata": "Q11177413",
+        "name": "ČSOB Stavební spořitelna"
+      }
+    },
+    {
       "displayName": "Danske Bank",
       "id": "danskebank-c75d31",
       "locationSet": {
@@ -6765,8 +6828,12 @@
       "tags": {
         "amenity": "bank",
         "brand": "Emirates NBD",
+        "brand:ar": "بنك الإمارات دبي الوطني",
+        "brand:en": "Emirates NBD",
         "brand:wikidata": "Q5372575",
-        "name": "Emirates NBD"
+        "name": "Emirates NBD",
+        "name:ar": "بنك الإمارات دبي الوطني",
+        "name:en": "Emirates NBD"
       }
     },
     {
@@ -8331,9 +8398,9 @@
     },
     {
       "displayName": "Halyk Bank",
-      "id": "halykbank-c4165a",
+      "id": "halykbank-894181",
       "locationSet": {
-        "include": ["kg", "kz", "ru", "tj", "uz"]
+        "include": ["kg", "kz", "uz"]
       },
       "matchNames": ["казкоммерцбанк"],
       "tags": {
@@ -9081,6 +9148,32 @@
       }
     },
     {
+      "displayName": "Intesa Sanpaolo Bank (Україна)",
+      "id": "intesasanpaolobank-c8dc19",
+      "locationSet": {"include": ["ua"]},
+      "matchNames": [
+        "bank intesa sanpaolo",
+        "intesa sanpaolo",
+        "pravex",
+        "pravex bank",
+        "ат \"правекс банк\"",
+        "банк інтеза санпаоло",
+        "інтеза санпаоло",
+        "правекс",
+        "правекс-банк"
+      ],
+      "tags": {
+        "amenity": "bank",
+        "brand": "Intesa Sanpaolo Bank",
+        "brand:en": "Intesa Sanpaolo Bank",
+        "brand:uk": "Інтеза Санпаоло Банк",
+        "brand:wikidata": "Q7238870",
+        "name": "Intesa Sanpaolo Bank",
+        "name:en": "Intesa Sanpaolo Bank",
+        "name:uk": "Інтеза Санпаоло Банк"
+      }
+    },
+    {
       "displayName": "Ipak Yoʻli banki",
       "id": "db7b15-99790d",
       "locationSet": {"include": ["uz"]},
@@ -9439,6 +9532,27 @@
       }
     },
     {
+      "displayName": "Kenya Commercial Bank",
+      "id": "kenyacommercialbank-ba8729",
+      "locationSet": {
+        "include": [
+          "bi",
+          "cd",
+          "ke",
+          "rw",
+          "ss",
+          "tz",
+          "ug"
+        ]
+      },
+      "tags": {
+        "amenity": "bank",
+        "brand": "Kenya Commercial Bank",
+        "brand:wikidata": "Q7193999",
+        "name": "Kenya Commercial Bank"
+      }
+    },
+    {
       "displayName": "Kerala Gramin Bank",
       "id": "keralagraminbank-34f411",
       "locationSet": {"include": ["in"]},
@@ -9735,6 +9849,18 @@
       }
     },
     {
+      "displayName": "Libra Internet Bank",
+      "id": "librainternetbank-9a9a30",
+      "locationSet": {"include": ["ro"]},
+      "matchNames": ["libra bank"],
+      "tags": {
+        "amenity": "bank",
+        "brand": "Libra Internet Bank",
+        "brand:wikidata": "Q6542431",
+        "name": "Libra Internet Bank"
+      }
+    },
+    {
       "displayName": "Lighthouse Credit Union",
       "id": "lighthousecreditunion-02b74e",
       "locationSet": {
@@ -9904,9 +10030,11 @@
       "tags": {
         "amenity": "bank",
         "brand": "Mashreq",
+        "brand:ar": "المشرق",
         "brand:en": "Mashreq",
         "brand:wikidata": "Q1538829",
         "name": "Mashreq",
+        "name:ar": "المشرق",
         "name:en": "Mashreq"
       }
     },
@@ -10044,12 +10172,13 @@
     },
     {
       "displayName": "Mercantil",
-      "id": "mercantil-b7a026",
-      "locationSet": {"include": ["001"]},
+      "id": "mercantil-0269b0",
+      "locationSet": {"include": ["ve"]},
       "tags": {
+        "alt_name": "Banco Mercantil",
         "amenity": "bank",
         "brand": "Mercantil",
-        "brand:wikidata": "Q6818004",
+        "brand:wikidata": "Q4854101",
         "name": "Mercantil"
       }
     },
@@ -10577,6 +10706,17 @@
         "brand": "Ngân hàng Chính sách xã hội",
         "brand:wikidata": "Q10800262",
         "name": "Ngân hàng Chính sách xã hội"
+      }
+    },
+    {
+      "displayName": "Ngân hàng Thương mại cổ phần Quốc Dân",
+      "id": "nganhangthuongmaicophanquocdan-a28d32",
+      "locationSet": {"include": ["vn"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Ngân hàng Thương mại cổ phần Quốc Dân",
+        "brand:wikidata": "Q10800265",
+        "name": "Ngân hàng Thương mại cổ phần Quốc Dân"
       }
     },
     {
@@ -11191,6 +11331,17 @@
         "brand": "Partners Banka",
         "brand:wikidata": "Q116894763",
         "name": "Partners Banka"
+      }
+    },
+    {
+      "displayName": "Patria Bank",
+      "id": "patriabank-9a9a30",
+      "locationSet": {"include": ["ro"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Patria Bank",
+        "brand:wikidata": "Q4854045",
+        "name": "Patria Bank"
       }
     },
     {
@@ -15058,6 +15209,17 @@
       }
     },
     {
+      "displayName": "Vista Bank",
+      "id": "vistabank-9a9a30",
+      "locationSet": {"include": ["ro"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Vista Bank",
+        "brand:wikidata": "Q12734873",
+        "name": "Vista Bank"
+      }
+    },
+    {
       "displayName": "ViviBanca",
       "id": "vivibanca-7b36b5",
       "locationSet": {"include": ["it"]},
@@ -16068,6 +16230,21 @@
       }
     },
     {
+      "displayName": "Дом.РФ",
+      "id": "domrf-0eb427",
+      "locationSet": {"include": ["ru"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "Дом.РФ",
+        "brand:en": "Dom.RF",
+        "brand:ru": "Дом.РФ",
+        "brand:wikidata": "Q4398083",
+        "name": "Дом.РФ",
+        "name:en": "Dom.RF",
+        "name:ru": "Дом.РФ"
+      }
+    },
+    {
       "displayName": "Зенит",
       "id": "zenit-0eb427",
       "locationSet": {"include": ["ru"]},
@@ -16294,6 +16471,42 @@
       }
     },
     {
+      "displayName": "Новиком",
+      "id": "novikom-0eb427",
+      "locationSet": {"include": ["ru"]},
+      "matchNames": [
+        "novikombank",
+        "новикомбанк"
+      ],
+      "tags": {
+        "amenity": "bank",
+        "brand": "Новиком",
+        "brand:en": "Novikom",
+        "brand:ru": "Новиком",
+        "brand:wikidata": "Q4322751",
+        "name": "Новиком",
+        "name:en": "Novikom",
+        "name:ru": "Новиком"
+      }
+    },
+    {
+      "displayName": "НРБанк",
+      "id": "nrbank-0eb427",
+      "locationSet": {"include": ["ru"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "НРБанк",
+        "brand:en": "NRBank",
+        "brand:ru": "НРБанк",
+        "brand:wikidata": "Q4315075",
+        "name": "НРБанк",
+        "name:en": "NRBank",
+        "name:ru": "НРБанк",
+        "official_name": "Национальный резервный банк",
+        "official_name:en": "National Reserve Bank"
+      }
+    },
+    {
       "displayName": "ОББ",
       "id": "ubb-126296",
       "locationSet": {"include": ["bg"]},
@@ -16431,27 +16644,6 @@
         "name": "Почта Банк",
         "name:en": "Post Bank",
         "name:ru": "Почта Банк"
-      }
-    },
-    {
-      "displayName": "Правекс-Банк",
-      "id": "pravexbank-c8dc19",
-      "locationSet": {"include": ["ua"]},
-      "matchNames": [
-        "intesa sanpaolo",
-        "pravex",
-        "ат \"правекс банк\"",
-        "правекс"
-      ],
-      "tags": {
-        "amenity": "bank",
-        "brand": "Правекс-Банк",
-        "brand:en": "Pravex Bank",
-        "brand:uk": "Правекс-Банк",
-        "brand:wikidata": "Q7238870",
-        "name": "Правекс-Банк",
-        "name:en": "Pravex Bank",
-        "name:uk": "Правекс-Банк"
       }
     },
     {
@@ -16946,15 +17138,16 @@
       "displayName": "ХасБанк",
       "id": "xacbank-031586",
       "locationSet": {"include": ["mn"]},
+      "matchNames": ["хаcбанк"],
       "tags": {
         "amenity": "bank",
-        "brand": "ХаcБанк",
+        "brand": "ХасБанк",
         "brand:en": "XacBank",
-        "brand:mn": "ХаcБанк",
+        "brand:mn": "ХасБанк",
         "brand:wikidata": "Q8042815",
-        "name": "ХаcБанк",
+        "name": "ХасБанк",
         "name:en": "XacBank",
-        "name:mn": "ХаcБанк"
+        "name:mn": "ХасБанк"
       }
     },
     {
@@ -19866,6 +20059,21 @@
       }
     },
     {
+      "displayName": "大東銀行",
+      "id": "daitobank-d7a9e7",
+      "locationSet": {"include": ["jp"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "大東銀行",
+        "brand:en": "Daito Bank",
+        "brand:ja": "大東銀行",
+        "brand:wikidata": "Q11436170",
+        "name": "大東銀行",
+        "name:en": "Daito Bank",
+        "name:ja": "大東銀行"
+      }
+    },
+    {
       "displayName": "大眾銀行（香港） Public Bank (Hong Kong)",
       "id": "publicbankhongkong-442838",
       "locationSet": {"include": ["hk"]},
@@ -20689,6 +20897,21 @@
         "name:nan-Latn-pehoeji": "Gio̍k-san Siong-gia̍p Gîn-hâng",
         "name:nan-Latn-tailo": "Gio̍k-san Siong-gia̍p Gîn-hâng",
         "name:zh": "玉山商業銀行"
+      }
+    },
+    {
+      "displayName": "琉球銀行",
+      "id": "bankoftheryukyus-d7a9e7",
+      "locationSet": {"include": ["jp"]},
+      "tags": {
+        "amenity": "bank",
+        "brand": "琉球銀行",
+        "brand:wikidata": "Q4587530",
+        "name": "琉球銀行",
+        "name:en": "Bank of the Ryukyus",
+        "name:ja": "琉球銀行",
+        "name:ja-Hira": "りゅうきゅうぎんこう",
+        "short_name": "りゅうぎん"
       }
     },
     {

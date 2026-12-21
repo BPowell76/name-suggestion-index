@@ -101,7 +101,7 @@
       "displayName": "B&M",
       "id": "bandm-622078",
       "locationSet": {"include": ["gb"]},
-      "matchNames": ["b&m stores"],
+      "matchNames": ["b&m store", "b&m stores"],
       "tags": {
         "brand": "B&M",
         "brand:wikidata": "Q4836931",
@@ -441,6 +441,17 @@
       }
     },
     {
+      "displayName": "Fix Price (Србија)",
+      "id": "fixprice-88a416",
+      "locationSet": {"include": ["rs"]},
+      "tags": {
+        "brand": "Fix Price",
+        "brand:wikidata": "Q4038791",
+        "name": "Fix Price",
+        "shop": "variety_store"
+      }
+    },
+    {
       "displayName": "Flying Tiger Copenhagen",
       "id": "flyingtigercopenhagen-261a35",
       "locationSet": {
@@ -589,6 +600,17 @@
         "brand": "Mäc-Geiz",
         "brand:wikidata": "Q1957126",
         "name": "Mäc-Geiz",
+        "shop": "variety_store"
+      }
+    },
+    {
+      "displayName": "Marché aux Affaires",
+      "id": "marcheauxaffaires-de8873",
+      "locationSet": {"include": ["be", "fr"]},
+      "tags": {
+        "brand": "Marché aux Affaires",
+        "brand:wikidata": "Q105030094",
+        "name": "Marché aux Affaires",
         "shop": "variety_store"
       }
     },
