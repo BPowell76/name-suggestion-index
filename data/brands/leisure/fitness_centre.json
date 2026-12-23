@@ -637,6 +637,18 @@
       }
     },
     {
+      "displayName": "EVO",
+      "id": "evo-d8ffd4",
+      "locationSet": {"include": ["no"]},
+      "preserveTags": ["^name"],
+      "tags": {
+        "brand": "EVO",
+        "brand:wikidata": "Q117221911",
+        "leisure": "fitness_centre",
+        "name": "EVO"
+      }
+    },
+    {
       "displayName": "F45 Training",
       "id": "f45training-e76881",
       "locationSet": {
@@ -889,6 +901,18 @@
         "brand:wikidata": "Q110300356",
         "leisure": "fitness_centre",
         "name": "Frame"
+      }
+    },
+    {
+      "displayName": "Fresh Fitness",
+      "id": "freshfitness-d8ffd4",
+      "locationSet": {"include": ["no"]},
+      "preserveTags": ["^name"],
+      "tags": {
+        "brand": "Fresh Fitness",
+        "brand:wikidata": "Q23042881",
+        "leisure": "fitness_centre",
+        "name": "Fresh Fitness"
       }
     },
     {

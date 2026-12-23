@@ -636,6 +636,18 @@
       }
     },
     {
+      "displayName": "Interoptik",
+      "id": "interoptik-4ee896",
+      "locationSet": {"include": ["no"]},
+      "preserveTags": ["^name"],
+      "tags": {
+        "brand": "Interoptik",
+        "brand:wikidata": "Q11977470",
+        "name": "Interoptik",
+        "shop": "optician"
+      }
+    },
+    {
       "displayName": "IRIS",
       "id": "iris-8232b6",
       "locationSet": {"include": ["ca"]},

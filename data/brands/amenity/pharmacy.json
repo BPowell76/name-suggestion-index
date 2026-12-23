@@ -4550,8 +4550,8 @@
     },
     {
       "displayName": "Ваша № 1",
-      "id": "fc4890-288c27",
-      "locationSet": {"include": ["ru"]},
+      "id": "fc4890-f5140f",
+      "locationSet": {"include": ["001"]},
       "tags": {
         "amenity": "pharmacy",
         "brand": "Ваша № 1",
@@ -5486,6 +5486,19 @@
         "healthcare": "pharmacy",
         "name": "Столичные аптеки",
         "name:en": "Stolichnye Apteki"
+      }
+    },
+    {
+      "displayName": "Таблетка.ру",
+      "id": "tabletkaru-288c27",
+      "locationSet": {"include": ["ru"]},
+      "tags": {
+        "amenity": "pharmacy",
+        "brand": "Таблетка.ру",
+        "brand:wikidata": "Q131346617",
+        "healthcare": "pharmacy",
+        "name": "Таблетка.ру",
+        "name:en": "Tabletka.ru"
       }
     },
     {
