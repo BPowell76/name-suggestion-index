@@ -7053,6 +7053,18 @@
       }
     },
     {
+      "displayName": "Prince Hypermart",
+      "id": "princehypermart-49e134",
+      "locationSet": {"include": ["ph"]},
+      "matchTags": ["shop/houseware"],
+      "tags": {
+        "brand": "Prince Hypermart",
+        "brand:wikidata": "Q28405980",
+        "name": "Prince Hypermart",
+        "shop": "supermarket"
+      }
+    },
+    {
       "displayName": "Prisma",
       "id": "prisma-cbb03b",
       "locationSet": {"include": ["ee", "fi"]},

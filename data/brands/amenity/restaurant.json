@@ -5,7 +5,7 @@
       "generic": [
         "^(bistro|buffet|büfé|fast food|food court|kantine|piccolo|restaurant|resto|taverna|trattoria|warung|dining hall)$",
         "^(chifa|chinese restaurant)$",
-        "^(pancake|steak)( house)?$",
+        "^(pancake|steak( house)?)$",
         "^(rumah|warung) makan$",
         "^(ресторан|столовая)$",
         "^caf[eé](t[eé]r[ií]a)?$",
@@ -9394,9 +9394,9 @@
         "brand:ko": "페리카나",
         "brand:wikidata": "Q17575847",
         "cuisine": "chicken",
-        "name": "페리카나 Chicken",
+        "name": "페리카나치킨",
         "name:en": "Pelicana Chicken",
-        "name:ko": "페리카나 Chicken"
+        "name:ko": "페리카나치킨"
       }
     },
     {
