@@ -19261,8 +19261,7 @@
         "工商銀行",
         "工行",
         "工銀",
-        "工銀（亞洲）",
-        "工銀亞洲"
+        "工銀（亞洲）"
       ],
       "tags": {
         "amenity": "bank",
@@ -19309,7 +19308,6 @@
         "ccb",
         "建行",
         "建行（亞洲）",
-        "建行亞洲",
         "建設銀行"
       ],
       "tags": {
@@ -20571,6 +20569,25 @@
         "name": "杭州银行",
         "name:en": "Bank ok Hangzhou",
         "name:zh": "杭州银行"
+      }
+    },
+    {
+      "displayName": "海南农商银行",
+      "locationSet": {"include": ["cn"]},
+      "matchNames": [
+        "HNRCB",
+        "海南农村商业银行"
+      ],
+      "tags": {
+        "amenity": "bank",
+        "brand": "海南农商银行",
+        "brand:en": "Hainan Rural Commercial Bank",
+        "brand:wikidata": "Q132817111",
+        "brand:zh": "海南农商银行",
+        "name": "海南农商银行",
+        "name:en": "Hainan Rural Commercial Bank",
+        "name:zh": "海南农商银行",
+        "short_name:en": "HNRCB"
       }
     },
     {
