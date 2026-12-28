@@ -3444,7 +3444,7 @@
       "locationSet": {
         "include": [
           "us-nj.geojson",
-          "us-ny-new_york_city.geojson"
+          "us-ny.geojson"
         ]
       },
       "tags": {
@@ -8097,6 +8097,22 @@
         "name": "益禾堂",
         "name:en": "YH.Tang",
         "name:zh": "益禾堂",
+        "takeaway": "yes"
+      }
+    },
+    {
+      "displayName": "老盐季",
+      "locationSet": {"include": ["cn"]},
+      "tags": {
+        "amenity": "cafe",
+        "brand": "老盐季",
+        "brand:wikidata": "Q143138525",
+        "brand:zh": "老盐季",
+        "brand:en": "Laoyanji",
+        "cuisine": "juice",
+        "name": "老盐季",
+        "name:zh": "老盐季",
+        "name:en": "Laoyanji",
         "takeaway": "yes"
       }
     },
