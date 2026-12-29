@@ -207,12 +207,12 @@ function buildFields(t: string, preset: Preset & { originalFields?: string[] }, 
   // We'll prefer it over `fields` to be backwards compatible with old versions
   // of iD (released between May 2026 and July 2026). This can eventually be
   // removed once there is no one using these old versions of iD.
-  const fields = preset.originalFields || preset.fields || [];
+  let fields = preset.originalFields || preset.fields || [];
 
   if (!preserveTags.some(s => s === '^name')) return fields;
-  if (t === 'brands')    return ['name', 'brand', ...fields];
-  if (t === 'operators') return ['name', 'operator', ...fields];
-  return fields;
+  if (t === 'brands')         fields = ['name', 'brand', ...fields];
+  else if (t === 'operators') fields = ['name', 'operator', ...fields];
+  return [...new Set(fields)];
 }
 
 
@@ -357,14 +357,19 @@ export function buildIDPresets(data: NsiData, opts: BuildIDPresetsOptions): Buil
       const logoURL = pickLogoURL(qid, wikidata);
 
       const preserveTags = item.preserveTags || properties.preserveTags || [];
+      const presetFields = buildFields(t, preset, preserveTags);
+
+      // Prefer `originalMoreFields` for the same reason as `originalFields`, see `buildFields`
+      const { originalMoreFields } = preset as Preset & { originalMoreFields?: string[] };
+      const presetMoreFields = originalMoreFields || preset.moreFields || [];
 
       const targetPreset: IDPreset = {
         name:         item.displayName,
         locationSet:  item.locationSet as {} & IDPreset['locationSet'],
         icon:         preset.icon!,
         geometry:     preset.geometry,
-        fields:       buildFields(t, preset, preserveTags),
-        moreFields:   preset.moreFields || [],
+        fields:       presetFields,
+        moreFields:   presetMoreFields.filter(field => !presetFields.includes(field)),
         tags:         sortObject(targetTags),
         matchScore:   2
       };

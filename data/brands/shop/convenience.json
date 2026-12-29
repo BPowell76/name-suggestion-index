@@ -984,6 +984,18 @@
       }
     },
     {
+      "displayName": "Boso",
+      "id": "boso-5b00ff",
+      "locationSet": {"include": ["hr"]},
+      "matchTags": ["shop/supermarket"],
+      "tags": {
+        "brand": "Boso",
+        "brand:wikidata": "Q143247001",
+        "name": "Boso",
+        "shop": "convenience"
+      }
+    },
+    {
       "displayName": "Box",
       "id": "box-023e9c",
       "locationSet": {"include": ["ua"]},
@@ -6370,6 +6382,7 @@
         "brand": "FamilyMart",
         "brand:en": "FamilyMart",
         "brand:ja": "ファミリーマート",
+        "brand:wikidata": "Q11247682",
         "name": "Tomony",
         "name:en": "Tomony",
         "name:ja": "トモニー",
